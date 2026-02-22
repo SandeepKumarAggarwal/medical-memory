@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.venv/
+venv/
+env/
+
+# Environment variables (SENSITIVE)
+.env
+.env.*
+*.env
+
+# Node
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Elasticsearch / Docker volumes
+data/
+esdata/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
